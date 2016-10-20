@@ -1,3 +1,16 @@
+## Ubuntu 16.04 install process
+
+```sh
+export DEBIAN_FRONTEND=noninteractive
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install ansible
+echo "localhost ansible_connection=local" > /etc/ansible/hosts
+
+ansible-galaxy install -r roles.yml
+ansible-playbook  -vvv fhir-build.yml
+```
+
 ## fhir-build.yml
 
 ```yaml
@@ -28,17 +41,4 @@
 ```yaml
 ---
 - src: geerlingguy.nginx
-```
-
-## notes to install
-
-```sh
-export DEBIAN_FRONTEND=noninteractive
-sudo apt-get update
-sudo apt-get upgrade
-sudo apt-get install ansible
-echo "localhost ansible_connection=local" > /etc/ansible/hosts
-
-ansible-galaxy install -r roles.yml
-ansible-playbook  -vvv fhir-build.yml
 ```
