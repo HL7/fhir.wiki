@@ -30,7 +30,7 @@
 - src: geerlingguy.nginx
 ```
 
-notes to install
+## notes to install
 
 ```sh
 export DEBIAN_FRONTEND=noninteractive
