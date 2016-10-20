@@ -1,5 +1,6 @@
-fhir-build.yml
-```
+## fhir-build.yml
+
+```yaml
 ---
 - hosts: all
   tasks:
@@ -22,13 +23,16 @@ fhir-build.yml
         index: "index.html index.htm"
 ```
 
-roles.yml
-```
+##roles.yml
+
+```yaml
+---
 - src: geerlingguy.nginx
 ```
 
 notes to install
-```
+
+```sh
 export DEBIAN_FRONTEND=noninteractive
 sudo apt-get update
 sudo apt-get upgrade
