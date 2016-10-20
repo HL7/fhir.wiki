@@ -1,0 +1,40 @@
+fhir-build.yml
+```
+---
+- hosts: all
+  tasks:
+    - debug: msg="hello world"
+    - apt: name=rsync
+    - user: name=fhir_upload comment="FHIR Upload" shell=/bin/bash
+    - authorized_key: user=fhir_upload key="ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDRh4advuDXquHexIHn44hY5E1oO8iay98ogCe4iLd/SDwsG7WzE77dnMsFpMmSAdQqbSmNLGKX87v3du0CzgQiGB5E+u4QxAqWBwfTRRyyLaBOryW5KDIwBmNkZPoI4sA5MT/sliNg0Cpaygw5n1oQA9Bk1ehdAIWLFEjXD0J+LUDQ0LEueF+eUwdJbPQjiLy2KogZ7+9rjRofx8G1MxxZGjikuiKd2s+sM/7Ikens84itpCG0/B9DO32QKRA5Cpculq5u3EU05Crwx/cXYevSMhQwJnz7isY/t9aIFy4XExIeqxL8FSXFvyTN8uRFxbxuq2DSbUZ9JzB0ixJxHiChmaQPpIQ8LkhUxJaBsEohb1S4BMKonNrHNuIoJwEpeoU/52A70glAEuQPsja2HjXQCiGVGoAmWrbWG7w8XsiAqjpxZl8QE67kMh97A41oUJSRyPaAT5QN/J1N7jkM0/7I88/uZZODkU6L2ybWOi08TVjJqFwlNvXIgM16Yem5rAOUE6jQD0EMa9U8CPaeFr2YtwKThT1IIkXRlsvjqNB3xBYf0JrDzJwIXzZVrHHwsETy1y/+3bmxpFYLo6QS4eZDsr3Htuz3k+fDbbvC+TA+JZ+x4X3b+2QB/QF4VacSom1aMf3eyCaewocrDvW+weOF/8idjo4UplCQfaj7Pqs7tQ== fhir_upload@build.fhir.org"
+    - file: path=/var/www/build.fhir.org state=directory mode=0755 owner=fhir_upload
+
+
+
+- hosts: all
+  roles:
+    - role: geerlingguy.nginx
+      nginx_remove_default_vhost: true
+      nginx_vhosts:
+      - listen: "80 default_server"
+        server_name: "build.fhir.org"
+        root: "/var/www/build.fhir.org"
+        index: "index.html index.htm"
+```
+
+roles.yml
+```
+- src: geerlingguy.nginx
+```
+
+notes to install
+```
+export DEBIAN_FRONTEND=noninteractive
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install ansible
+echo "localhost ansible_connection=local" > /etc/ansible/hosts
+
+ansible-galaxy install -r roles.yml
+ansible-playbook  -vvv fhir-build.yml
+```
