@@ -54,7 +54,7 @@ ansible-playbook  -vvv fhir-build.yml
               application/fhir+xml xml;
           }
           add_header Vary Accept;
-          try_files $uri/index.html $uri$fhir_suffix $uri =404;
+          try_files $uri $uri/index.html $uri$fhir_suffix   =404;
 ```
 
 ##roles.yml
