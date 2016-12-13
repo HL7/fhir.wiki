@@ -73,3 +73,9 @@ ansible-playbook  -vvv fhir-build.yml
 - src: geerlingguy.nginx
 - src: geerlingguy.letsencrypt
 ```
+
+
+# Additional config
+
+sudo apt-get install python-pip
+sudo pip install awscli boto3 requests
