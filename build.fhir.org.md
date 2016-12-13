@@ -47,14 +47,22 @@ ansible-playbook  -vvv fhir-build.yml
         server_name: "build.fhir.org"
         root: "/var/www/build.fhir.org"
         extra_parameters: |
-          expires 5m;
-          include mime.types;
-          types {
-              application/fhir+json json;
-              application/fhir+xml xml;
-          }
-          add_header Vary Accept;
-          try_files $uri $uri$fhir_suffix $uri/index.html   =404;
+            expires 5m;
+            include mime.types;
+            types {
+                application/fhir+json json;
+                application/fhir+xml xml;
+            }
+            add_header Vary Accept;
+            try_files $uri $uri$fhir_suffix $uri/index.html   =404;
+            location ~ ^/ig/(?<org>[^/]+)\/(?<repo>[^/]+)$ {
+                rewrite [^/]$ $uri/ redirect;
+            }
+            location /ig {
+                root /var/www;
+                try_files $uri $uri$fhir_suffix $uri/index.html   =404;
+            }
+
 ```
 
 ##roles.yml
