@@ -79,3 +79,31 @@ ansible-playbook  -vvv fhir-build.yml
 
 sudo apt-get install python-pip
 sudo pip install awscli boto3 requests
+
+## SVN Bridge
+
+    git svn clone http://gforge.hl7.org/svn/fhir/trunk/build -r 2403
+
+```
+$ cat /home/fhir_upload/fhir-ci-bridge.sh
+
+#!/bin/bash
+
+cd /home/fhir_upload/fhir-ci-bridge
+git svn rebase
+git push
+```
+
+```
+$ git remote -v
+origin	git@github_fhir_svn_deploy_key:hl7-fhir/fhir-svn.git (fetch)
+origin	git@github_fhir_svn_deploy_key:hl7-fhir/fhir-svn.git (push)
+```
+
+```
+$ cat ~/.ssh/config 
+Host github_fhir_svn_deploy_key
+  HostName github.com
+  User git
+  IdentityFile ~/.ssh/deploy_fhir_svn
+```
