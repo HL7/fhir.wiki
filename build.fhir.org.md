@@ -112,9 +112,17 @@ Host github_fhir_svn_deploy_key
   IdentityFile ~/.ssh/deploy_fhir_svn
 ```
 
-## Cron
 
 ```cron
 * * * * * /home/fhir_upload/fhir-ci-bridge.sh > /dev/null
+```
+
+## IG Builder
+
+```sh
+$ git clone https://github.com/jmandel/fhir-ig-builder
+```
+
+```cron
 * * * * * cd /home/fhir_upload/fhir-ig-builder && PATH=$PATH:/usr/local/bin ZULIP_API_KEY=my-bot-key ZULIP_EMAIL=ig-build-bot@chat.fhir.org  python publish_local.py
 ```
