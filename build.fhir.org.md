@@ -52,6 +52,9 @@ ansible-playbook  -vvv fhir-build.yml
             types {
                 application/fhir+json json;
                 application/fhir+xml xml;
+                text/plain log;
+                text/plain md;
+                application/json jsonld;
             }
             add_header 'Access-Control-Allow-Origin' '*';
             add_header 'Access-Control-Allow-Methods' 'GET, POST, OPTIONS';
