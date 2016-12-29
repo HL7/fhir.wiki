@@ -53,7 +53,11 @@ ansible-playbook  -vvv fhir-build.yml
                 application/fhir+json json;
                 application/fhir+xml xml;
             }
+            add_header 'Access-Control-Allow-Origin' '*';
+            add_header 'Access-Control-Allow-Methods' 'GET, POST, OPTIONS';
+            add_header 'Access-Control-Allow-Headers' 'DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type';
             add_header Vary Accept;
+
             try_files $uri $uri$fhir_suffix $uri/index.html   =404;
             location ~ ^/ig/(?<org>[^/]+)\/(?<repo>[^/]+)$ {
                 rewrite [^/]$ $uri/ redirect;
