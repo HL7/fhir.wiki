@@ -122,7 +122,10 @@ Host github_fhir_svn_deploy_key
 
 ## IG Builder
 
+
 ```sh
+$ sudo gem install jekyll
+$ sudo gem install jekyll-asciidoc
 $ git clone https://github.com/jmandel/fhir-ig-builder
 ```
 
