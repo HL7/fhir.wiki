@@ -1,4 +1,4 @@
-_As of September, 2018, the core development of the FHIR specification is moving from GForge/svn to GitHub. If you've been committing to the specification via svn, here's what you need to know about the transition._
+_Starting on September 7, 2018, the core development of the FHIR specification is moving from GForge/svn to GitHub. The subversion repository will become read-only on September 7, and the GitHub repository will be available for writes by September 10. If you've been committing to the specification via svn, here's what you need to know about the transition._
 
 ## Get Started with git, GitHub, and the FHIR Spec
 
