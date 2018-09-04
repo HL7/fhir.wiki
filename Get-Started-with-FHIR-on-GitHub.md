@@ -6,7 +6,7 @@ _Starting on September 7, 2018, the core development of the FHIR specification i
 
 2. Download and install a git client for your operating system. There are myriad clients available, each with different selling points — but for consistency, the instructions here will assume you're installing the standard, open-source `git` command-line client. For details on how to get started, follow the instructions at https://git-scm.com/book/en/v2/Getting-Started-Installing-Git. 
 
-3. Clone the FHIR specification from GitHub by browsing to https://github.com/hl7-fhir/fhir-svn and choosing "Clone or download". You can clone using HTTPS, in which case you'll need to enter your username and password each time you connect; or you can set up ssh keys to automatically authenticate ([details here](https://help.github.com/articles/connecting-to-github-with-ssh/)).
+3. Clone the FHIR specification from GitHub by browsing to https://github.com/hl7/fhir (NOTE: this link will be broken until 9/7; for a preview, see https://github.com/hl7-fhir/fhir-svn). and choosing "Clone or download". You can clone using HTTPS, in which case you'll need to enter your username and password each time you connect; or you can set up ssh keys to automatically authenticate ([details here](https://help.github.com/articles/connecting-to-github-with-ssh/)).
 
 
 ## Submit changes to the FHIR spec by pushing from a local clone
@@ -26,7 +26,7 @@ Now that you have a local clone of the FHIR spec, you can get to work making the
 
 7. If everything looks good, you can push your changes up to GitHub via `git push -u origin feature_branch_name`. (In this example, that'd be `git push -u origin jmandel-history-with-git`).
 
-8. Create a "Pull Request" in GitHub to get your changes merged. To do this you can browse to https://github.com/hl7/fhir where you should see your recent change flagged at the top of the screen with a "Create pull request" button. (If not, just click "New pull request" and choose your newly pushed branch as the "compare:" branch.
+8. Create a "Pull Request" in GitHub to get your changes merged. To do this you can browse to https://github.com/hl7/fhir (NOTE: this link will be broken until 9/7; for a preview, see https://github.com/hl7-fhir/fhir-svn) where you should see your recent change flagged at the top of the screen with a "Create pull request" button. (If not, just click "New pull request" and choose your newly pushed branch as the "compare:" branch.
 
 9. Once you complete the request by clicking the green "Create pull request" button, you'll see that status checks are pending. These status checks ensure that your branch is up-to-date and that your proposed changes have not introduced any build errors. (Behind the scenes, the FHIR build tool's `publish.sh` is running on a cloud server, just as it did on your local machine in step 5 to check for errors.)
 
@@ -36,7 +36,7 @@ Now that you have a local clone of the FHIR spec, you can get to work making the
 
 For a truly tiny specification change, like correcting a simple typo, it's possible to complete the editing and pull request process from directly within the web browser.
 
-1. Navigate to a page that has a typo, like https://github.com/hl7/fhir/blob/master/source/history.html. Then click the pencil icon ("edit this file") and make changes inline.
+1. Navigate to a page that has a typo, like https://github.com/hl7/fhir/blob/master/source/history.html. (NOTE: this link will be broken until 9/7; for a preview, see https://github.com/hl7-fhir/fhir-svn/blob/master/source/history.html) Then click the pencil icon ("edit this file") and make changes inline.
 
 2. At the bottom of the screen, add a description outlining your changes, and choose "Create a new branch", giving it a descriptive name.  A best practice is to prefix your branches with your github username. So for example if I wanted to propose an update to FHIR's `history.html` page to correct a spelling error, I might name the branch `jmandel-history-typo`.
 
