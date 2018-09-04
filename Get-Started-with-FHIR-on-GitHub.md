@@ -32,7 +32,7 @@ Now that you have a local clone of the FHIR spec, you can get to work making the
 
 10. Once status checks have completed without errors, you will be able to your pull request into the `master` branch.
 
-## Submit changes to the FHIR spec by direct edits in GitHub's UI
+## Quick-fix typos by direct edits in GitHub's UI
 
 For a truly tiny specification change, like correcting a simple typo, it's possible to complete the editing and pull request process from directly within the web browser.
 
