@@ -1,4 +1,4 @@
-_Starting on September 7, 2018, the core development of the FHIR specification is moving from GForge/svn to GitHub. The subversion repository will become read-only on September 7, and the GitHub repository will be available for writes by September 10. If you've been committing to the specification via svn, here's what you need to know about the transition._
+_Starting on September 7, 2018, the core development of the FHIR specification is moving from GForge/svn to GitHub. The subversion repository will become read-only on September 7, and the GitHub repository will be available for writes by September 10. If you've been committing to the specification via svn, here's what you need to know about the transition. Please note that over time, we'll be looking at better ways to incorporate code review and approvals as steps in the process of developing the specification, especially to protect normative content from undesired changes. For now, though, we're adopting the committers model we had in svn, where community members agree to a set of common standards about when and how edits can be made._
 
 ## Get Started with git, GitHub, and the FHIR Spec
 
@@ -28,6 +28,16 @@ Now that you have a local clone of the FHIR spec, you can get to work making the
 
 8. Create a "Pull Request" in GitHub to get your changes merged. To do this you can browse to https://github.com/hl7/fhir where you should see your recent change flagged at the top of the screen with a "Create pull request" button. (If not, just click "New pull request" and choose your newly pushed branch as the "compare:" branch.
 
-7. Once you complete the request by clicking the green p"Create pull request" button, you'll see that status checks are pending. These status checks ensure that your branch is up-to-date and that your proposed changes have not introduced any build errors. (Behind the scenes, the FHIR build tool's `publish.sh` is running on a cloud server, just as it did on your local machine in step 5 to check for errors.) Once status checks have completed without errors, you will be able to your pull request into the `master` branch.
+9. Once you complete the request by clicking the green "Create pull request" button, you'll see that status checks are pending. These status checks ensure that your branch is up-to-date and that your proposed changes have not introduced any build errors. (Behind the scenes, the FHIR build tool's `publish.sh` is running on a cloud server, just as it did on your local machine in step 5 to check for errors.)
 
-Please note that over time, we'll be looking at better ways to incorporate code review and approvals as steps in the process of developing the specification, especially to protect normative content from undesired changes. For now, though, we're adopting the committers model we had in svn, where community members agree to a set of common expectations about when and how edits can be made.
+10. Once status checks have completed without errors, you will be able to your pull request into the `master` branch.
+
+## Submit changes to the FHIR spec by pushing from a local clone
+
+For a truly tiny specification change, like correcting a simple typo, it's possible to complete the editing and pull request process from directly within the web browser.
+
+1. Navigate to a page that has a typo, like https://github.com/hl7/fhir/blob/master/source/history.html. Then click the pencil icon ("edit this file") and make changes inline.
+
+2. At the bottom of the screen, add a description outlining your changes, and choose "Create a new branch", giving it a descriptive name.  A best practice is to prefix your branches with your github username. So for example if I wanted to propose an update to FHIR's `history.html` page to correct a spelling error, I might name the branch `jmandel-history-typo`.
+
+3. Complete the form by clicking "Create pull request", following the instructions starting at step 9 in the detailed outline above.
