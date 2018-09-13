@@ -29,7 +29,7 @@ Before starting changes, make sure you have the latest changes to the repository
 
 This will display the pull dialog:
 
-![TortoiseGit Pull](images/fhir-tortoisegit-pull.png)
+![TortoiseGit Pull](images/fhir-tortoisegit-pull-dialog.png)
 
 Accept the default options and click okay. This will display a progress dialog detailing the synchronization process. If you already have the latest, you'll see a message indicating you're up to date:
 
