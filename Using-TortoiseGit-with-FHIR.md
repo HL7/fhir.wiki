@@ -62,7 +62,7 @@ Enter the name of the branch, `brynrhodes-cdsresources-qa` in this case, and che
 
 ### Committing your changes
 
-Once you have made your local changes and verified that they build locally, you need to commit your changes to your local repository. Right click on the folder and select Get Commit -> "branch name", where "branch name" is the name of your feature branch:
+Once you have made your local changes and verified that they build locally, you need to commit your changes to your local repository. Right click on the repository folder and select Git Commit -> "branch name", where "branch name" is the name of your feature branch:
 
 ![TortoiseGit Commit Menu](images/fhir-tortoisegit-commit-menu.png)
 
