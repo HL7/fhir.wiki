@@ -25,15 +25,15 @@ Accept all the default options here and just click okay, and the TortoiseGit cli
 
 Before starting changes, make sure you have the latest changes to the repository. Right click on the root repository folder and select "TortoiseGit|Pull...":
 
-![TortoiseGit Pull Dialog](fhir-tortoisegit-pull-menu.png)
+![TortoiseGit Pull Dialog](images/fhir-tortoisegit-pull-menu.png)
 
 This will display the pull dialog:
 
-![TortoiseGit Pull](fhir-tortoisegit-pull.png)
+![TortoiseGit Pull](images/fhir-tortoisegit-pull.png)
 
 Accept the default options and click okay. This will display a progress dialog detailing the synchronization process. If you already have the latest, you'll see a message indicating you're up to date:
 
-![TortoiseGit Up To Date](fhir-tortoisegit-uptodate.png)
+![TortoiseGit Up To Date](images/fhir-tortoisegit-uptodate.png)
 
 ## Creating a feature branch
 
@@ -48,15 +48,15 @@ Once you have an up-to-date local copy, making changes to the spec involves:
 
 First, create a local branch with a descriptive name. Right click on the repository folder and select "Create branch...":
 
-![TortoiseGit Create Branch Menu](fhir-tortoisegit-createbranch-menu.png)
+![TortoiseGit Create Branch Menu](images/fhir-tortoisegit-createbranch-menu.png)
 
 This will display the "Create branch dialog":
 
-![TortoiseGit Create Branch Dialog](fhir-tortoisegit-createbranch-dialog.png)
+![TortoiseGit Create Branch Dialog](images/fhir-tortoisegit-createbranch-dialog.png)
 
 Enter the name of the branch, `brynrhodes-cdsresources-qa` in this case, and check the "Switch to new branch". Then click okay and you TortoiseGit will create the branch and switch to it:
 
-![TortoiseGit Create Branch Complete](fhir-tortoisegit-createbranch-complete.png)
+![TortoiseGit Create Branch Complete](images/fhir-tortoisegit-createbranch-complete.png)
 
 > Note: Creating a branch in Git is a very lightweight operation, all it really does is remember where you were in the commit log when you created the branch.
 
@@ -64,11 +64,11 @@ Enter the name of the branch, `brynrhodes-cdsresources-qa` in this case, and che
 
 Once you have made your local changes and verified that they build locally, you need to commit your changes to your local repository. Right click on the folder and select Get Commit -> "branch name", where "branch name" is the name of your feature branch:
 
-![TortoiseGit Commit Menu](fhir-tortoisegit-commit-menu.png)
+![TortoiseGit Commit Menu](images/fhir-tortoisegit-commit-menu.png)
 
 This will open the Commit dialog, showing a list of the files that you have changed in your working directory:
 
-![TortoiseGit Commit Dialog](fhir-tortoisegit-commit-dialog.png)
+![TortoiseGit Commit Dialog](images/fhir-tortoisegit-commit-dialog.png)
 
 By default, any files that are modified will be selected. Add a commit message, typically starting with GF#XXXX: where XXXX is the number of a GForge tracker item that covers the change you are making. In this case, we're just making some QA updates, so there isn't an associated GForge tracker.
 
@@ -76,29 +76,29 @@ By default, any files that are modified will be selected. Add a commit message, 
 
 Once you're happy with the commit, press the Commit button to start the commit process:
 
-![TortoiseGit Commit Success](fhir-tortoisegit-commit-success.png)
+![TortoiseGit Commit Success](images/fhir-tortoisegit-commit-success.png)
 
 ### Pushing your commits to Github
 
 Once you've successfully committed your changes to your feature branch in your local repository, they need to be pushed to the remote repository. From a successful commit, you can start this process by selecting the "Push" button displayed in the above dialog, but you can also always execute a Push from the TortoiseGit right click menu. The Push dialog lets you choose what you want to push:
 
-![TortoiseGit Push Dialog](fhir-tortoisegit-push-dialog.png)
+![TortoiseGit Push Dialog](images/fhir-tortoisegit-push-dialog.png)
 
 This dialog allows you to "push" changes from a local branch to a remote branch in the remote repository. Initially, the Remote: branch is empty (because this is a new feature branch that currently only exists in your local repository). What we want to do is create the same branch in the remote repository, so copy the name of your Local branch and paste it into the Remote branch. Also, be sure to check the "Set upstream/track remote branch" option, this tells Git that you want these two branches to be "the same", so that the next time you commit changes to this branch locally, Git will by default know where they should be pushed.
 
 Leave the rest of the options set to their defaults and select OK to start the push:
 
-![TortoiseGit Push Success](fhir-tortoisegit-push-success.png)
+![TortoiseGit Push Success](images/fhir-tortoisegit-push-success.png)
 
 ### Creating a pull request
 
 Once your feature branch is pushed to the remote repository, you'll need to submit a "Pull Request" (often shortened to just PR) in order to request that your changes be reviewed and merged into the master branch. Although you can do this with the TortoiseGit client, the GitHub user interface is a bit more user friendly, just navigate to the repository main page and look for the banner indicating the branch was just pushed:
 
-![FHIR Recent Push](fhir-recent-push-banner.png)
+![FHIR Recent Push](images/fhir-recent-push-banner.png)
 
 Click the "Compare & pull request" button to create a pull request for your feature branch:
 
-![FHIR Open Pull Request](fhir-open-pull-request.png)
+![FHIR Open Pull Request](images/fhir-open-pull-request.png)
 
 Click the "Create pull request" button and your pull request is submitted!
 
@@ -106,15 +106,15 @@ Click the "Create pull request" button and your pull request is submitted!
 
 Once you've submitted a pull request, the change will be reviewed and merged into the master branch. Before making any additional changes, you'll need to switch back to the master branch. To switch, right click on the repository folder and select "TortoiseGit|Switch/Checkout..."
 
-![TortoiseGit Switch Menu](fhir-tortoisegit-switch-menu.png)
+![TortoiseGit Switch Menu](images/fhir-tortoisegit-switch-menu.png)
 
 This will bring up the "Switch" dialog to let you choose the branch you want to switch to:
 
-![TortoiseGit Switch Dialog](fhir-tortoisegit-switch-dialog.png)
+![TortoiseGit Switch Dialog](images/fhir-tortoisegit-switch-dialog.png)
 
 Select the `master` branch, leave the rest of the options as they are, and click OK:
 
-![TortoiseGit Switch Success](fhir-tortoisegit-switch-success.png)
+![TortoiseGit Switch Success](images/fhir-tortoisegit-switch-success.png)
 
 This "switches" you back to your local master branch.
 
