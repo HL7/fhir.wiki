@@ -42,14 +42,29 @@ Once you have an up-to-date local copy, making changes to the spec involves:
 1. Creating a local "branch"
 2. Committing the changes to your local repository
 3. Pushing your changes to Github
+4. Creating a pull request
 
 ### Creating a local branch
+
+First, create a local branch with a descriptive name. Right click on the repository folder and select "Create branch...":
+
+![TortoiseGit Create Branch Menu](fhir-tortoisegit-createbranch-menu.png)
+
+This will display the "Create branch dialog":
+
+![TortoiseGit Create Branch Dialog](fhir-tortoisegit-createbranch-dialog.png)
+
+Enter the name of the branch, `brynrhodes-cdsresources-qa` in this case, and check the "Switch to new branch". Then click okay and you TortoiseGit will create the branch and switch to it:
+
+![TortoiseGit Create Branch Complete](fhir-tortoisegit-createbranch-complete.png)
+
+> Note: Creating a branch in Git is a very lightweight operation, all it really does is remember where you were in the commit log when you created the branch.
 
 ### Committing your changes
 
 ### Pushing your commits to Github
 
-
+### Creating a pull request
 
 
 
