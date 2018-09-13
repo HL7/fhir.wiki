@@ -21,4 +21,38 @@ Accept all the default options here and just click okay, and the TortoiseGit cli
 
 # Making and Committing Changes on a Feature Branch
 
+## "Getting Latest"
+
+Before starting changes, make sure you have the latest changes to the repository. Right click on the root repository folder and select "TortoiseGit|Pull...":
+
+![TortoiseGit Pull Dialog](fhir-tortoisegit-pull-menu.png)
+
+This will display the pull dialog:
+
+![TortoiseGit Pull](fhir-tortoisegit-pull.png)
+
+Accept the default options and click okay. This will display a progress dialog detailing the synchronization process. If you already have the latest, you'll see a message indicating you're up to date:
+
+![TortoiseGit Up To Date](fhir-tortoisegit-uptodate.png)
+
+## Creating a feature branch
+
+Once you have an up-to-date local copy, making changes to the spec involves:
+
+1. Creating a local "branch"
+2. Committing the changes to your local repository
+3. Pushing your changes to Github
+
+### Creating a local branch
+
+### Committing your changes
+
+### Pushing your commits to Github
+
+
+
+
+
+
+
 
