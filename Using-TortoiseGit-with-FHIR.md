@@ -21,4 +21,53 @@ Accept all the default options here and just click okay, and the TortoiseGit cli
 
 # Making and Committing Changes on a Feature Branch
 
+## "Getting Latest"
+
+Before starting changes, make sure you have the latest changes to the repository. Right click on the root repository folder and select "TortoiseGit|Pull...":
+
+![TortoiseGit Pull Dialog](fhir-tortoisegit-pull-menu.png)
+
+This will display the pull dialog:
+
+![TortoiseGit Pull](fhir-tortoisegit-pull.png)
+
+Accept the default options and click okay. This will display a progress dialog detailing the synchronization process. If you already have the latest, you'll see a message indicating you're up to date:
+
+![TortoiseGit Up To Date](fhir-tortoisegit-uptodate.png)
+
+## Creating a feature branch
+
+Once you have an up-to-date local copy, making changes to the spec involves:
+
+1. Creating a local "branch"
+2. Committing the changes to your local repository
+3. Pushing your changes to Github
+4. Creating a pull request
+
+### Creating a local branch
+
+First, create a local branch with a descriptive name. Right click on the repository folder and select "Create branch...":
+
+![TortoiseGit Create Branch Menu](fhir-tortoisegit-createbranch-menu.png)
+
+This will display the "Create branch dialog":
+
+![TortoiseGit Create Branch Dialog](fhir-tortoisegit-createbranch-dialog.png)
+
+Enter the name of the branch, `brynrhodes-cdsresources-qa` in this case, and check the "Switch to new branch". Then click okay and you TortoiseGit will create the branch and switch to it:
+
+![TortoiseGit Create Branch Complete](fhir-tortoisegit-createbranch-complete.png)
+
+> Note: Creating a branch in Git is a very lightweight operation, all it really does is remember where you were in the commit log when you created the branch.
+
+### Committing your changes
+
+### Pushing your commits to Github
+
+### Creating a pull request
+
+
+
+
+
 
