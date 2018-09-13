@@ -3,7 +3,7 @@ For Windows users, TortoiseGit provides a Windows Shell Interface for git. This 
 First, download and install the latest TortoiseGit: https://tortoisegit.org/download/
 
 # Create a Local Clone
-Once you have the TortoiseGit client installed, you'll need to clone the FHIR repository locally. A _clone_ is a local copy of the repository that you can use. Git is a _distributed_ source control system, which means that each copy of the repository can manage it's own set of changes.
+Once you have the TortoiseGit client installed, you'll need to clone the FHIR repository locally. A _clone_ is a local copy of the repository that you can use. Git is a _distributed_ source control system, which means that each copy of the repository can manage its own set of changes.
 
 > NOTE: For SVN users that already have a local checkout, do not clone into that directory. Instead, create a new directory for the Git clone.
 
