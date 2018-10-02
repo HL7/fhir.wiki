@@ -11,29 +11,34 @@ To clone the repository, first, copy the repository URL from the main page of th
 
 ![FHIR Clone or Download Dialog](images/fhir-clone-or-download-dialog.png)
 
-Next, decide where you want the repository locally, right-click on the folder you've chosen and select "Git Clone..." to display the Clone dialog:
+Next, go to GitKraken, select "Clone Repo" from the "File" menu and paste the url into the "Url" textbox. The dialogbox allows you to change where the local copy will reside. Start cloning by clicking "Clone the repo".
 
-![FHIR TortoiseGit Clone Dialog](images/fhir-tortoisegit-clone-dialog.png)
+![FHIR GitKraken Clone Dialog](images/gitkraken-fhir-clone-dialog.png)
 
-Note that this will create a sub-folder with the same name as the repository (_fhir_ in this case), so if you've already created a folder called FHIR and that's where you're cloning, you'll end up with two FHIRs in your path. For example, to clone the repository above, I right-clicked on the "C:\Users\Bryn\Documents\Src\HL7" folder, and the repository will be cloned into a new sub-directory: "C:\Users\Bryn\Documents\Src\HL7\fhir".
+Note that this will create a sub-folder with the same name as the repository (_fhir_ in this case) within the directory specified in the "Where to clone to" textbox, so you do not need (nor should you) create that directory yourself.
 
-Accept all the default options here and just click okay, and the TortoiseGit client will create the local clone.
 
 # Making and Committing Changes on a Feature Branch
 
+You will do your work on your own "feature branch", which is a branch of the main branch, normally called "master". Before you commence work on a bug or new feature, you will need to make sure our local copy has the latest changes coming in from other authors on that master branch. Obviously, if you have just cloned a repository, you will already have the latest changes. 
+
 ## "Getting Latest"
 
-Before starting changes, make sure you have the latest changes to the repository. Right click on the root repository folder and select "TortoiseGit|Pull...":
+To update your local copy with master, right click on the "master" branche and select "Pull (fast-forward if possible)" (since this will "pull" the other author's changes from the github server into your own copy):
 
-![TortoiseGit Pull Dialog](images/fhir-tortoisegit-pull-menu.png)
+![GitKraken Pull menu](images/gitkraken-pull-from-master.png)
 
 This will display the pull dialog:
 
-![TortoiseGit Pull](images/fhir-tortoisegit-pull-dialog.png)
+GitKraken will integrate the changes with your local copy, and show a dialog reporting success when done in the right upper corner of your screen:
 
-Accept the default options and click okay. This will display a progress dialog detailing the synchronization process. If you already have the latest, you'll see a message indicating you're up to date:
+![GitKraken Pull success](images/gitkraken-pull-success.png)
 
-![TortoiseGit Up To Date](images/fhir-tortoisegit-uptodate.png)
+If the pull fails, you will see this:
+
+![GitKraken Pull failure](images/gitkraken-pull-failure.png)
+
+Note that GitKraken mentions "merge conflicts" in this dialog. When this happens while you are doing a pull, this means that you have accidentally been making local changes directly on the master branch, and not on your own feature branch. If you follow the instructions in this document this should never happen.
 
 ## Creating a feature branch
 
