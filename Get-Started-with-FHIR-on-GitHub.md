@@ -2,7 +2,7 @@ _Starting on September 7, 2018, the core development of the FHIR specification i
 
 ## Get Started with git, GitHub, and the FHIR Spec
 
-1. Please **let us know your GitHub username** so we can ensure you're a member of the right teams (i.e., so we can give you the permissions you need to commit). To do this, just send a message to the ["GitHub Usernames" stream of #committers](https://chat.fhir.org/#narrow/stream/9-committers/topic/GitHub.20Usernames) listing your username. For example, my message just says "I'm `jmandel`". (Pro tip: put your username between back-quotes to format it with a monospace font.)
+1. Please **sign up for GitHub** and **let us know your GitHub username** so we can ensure you're a member of the right teams (i.e., so we can give you the permissions you need to commit). To do this, just send a message to the ["GitHub Usernames" stream of #committers](https://chat.fhir.org/#narrow/stream/9-committers/topic/GitHub.20Usernames) listing your username. For example, my message just says "I'm `jmandel`". (Pro tip: put your username between back-quotes to format it with a monospace font.)
 
 2. Download and install a git client for your operating system. There are myriad clients available, each with different selling points — but for consistency, the instructions here will assume you're installing the standard, open-source `git` command-line client. For details on how to get started, follow the instructions at https://git-scm.com/book/en/v2/Getting-Started-Installing-Git. 
 
