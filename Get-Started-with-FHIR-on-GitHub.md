@@ -30,7 +30,7 @@ Now that you have a local clone of the FHIR spec, you can get to work making the
 
 9. Once you complete the request by clicking the green "Create pull request" button, you'll see that status checks are pending. These status checks ensure that your branch is up-to-date and that your proposed changes have not introduced any build errors. (Behind the scenes, the FHIR build tool's `publish.sh` is running on a cloud server, just as it did on your local machine in step 5 to check for errors.)
 
-10. Once status checks have completed without errors, you will be able to merge your pull request into the `master` branch.
+10. Once status checks have completed without errors, you will be able to merge your pull request into the `master` branch. Just after you merge, you can click "Delete" in GitHub to delete your now-merged branch.
 
 ## Quick-fix typos by direct edits in GitHub's UI
 
