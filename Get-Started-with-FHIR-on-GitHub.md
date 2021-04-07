@@ -24,7 +24,7 @@ Now that you have a local clone of the FHIR spec, you can get to work making the
 
 6. If everything looks good, you can commit your work. First, add any files that need to be committed via `git add`. (In this case of this example, I'd do `git add source/history.html`) Then you can `git commit` to commit your changes. You'll be prompted for a commit message, who should be a short, descriptive explanation of the changes you've made. You can also supply this message directly via the `-m` flag, so in this example I might do `git commit -m "Add GitHub links to history.html"`
 
-7. Make sure that the main branch has not been updated in the mean time, and repeat step 1.
+7. Make sure that the main branch has not been updated in the meantime, by repeating step 1.
 
 8. Merge the main branch into your feature branch name `git checkout feature_branch_name` (In this example, that'd be `git checkout jmandel-history-with-git`), followed by `git merge master`. If you encounter conflicts, these must be resolved.
 
