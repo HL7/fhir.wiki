@@ -32,7 +32,7 @@ Now that you have a local clone of the FHIR spec, you can get to work making the
 
 10. If everything looks good, you can push your changes up to GitHub via `git push -u origin feature_branch_name`. (In this example, that'd be `git push -u origin jmandel-history-with-git`).
 
-11. Create a "Pull Request" in GitHub to get your changes merged. To do this you can browse to https://github.com/hl7/fhir (NOTE: this link will be broken until 9/7; for a preview, see https://github.com/hl7-fhir/fhir-svn) where you should see your recent change flagged at the top of the screen with a "Create pull request" button. (If not, just click "New pull request" and choose your newly pushed branch as the "compare:" branch.
+11. Create a "Pull Request" in GitHub to get your changes merged. To do this you can browse to https://github.com/hl7/fhir where you should see your recent change flagged at the top of the screen with a "Create pull request" button. (If not, just click "New pull request" and choose your newly pushed branch as the "compare:" branch.
 
 12. Once you complete the request by clicking the green "Create pull request" button, you'll see that status checks are pending. These status checks ensure that your branch is up-to-date and that your proposed changes have not introduced any build errors. (Behind the scenes, the FHIR build tool's `publish.sh` is running on a cloud server, just as it did on your local machine in step 5 to check for errors.)
 
