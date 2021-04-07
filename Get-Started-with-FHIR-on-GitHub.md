@@ -6,7 +6,7 @@ _Starting on September 7, 2018, the core development of the FHIR specification i
 
 2. Download and install a git client for your operating system. There are myriad clients available, each with different selling points — but for consistency, the instructions here will assume you're installing the standard, open-source `git` command-line client. For details on how to get started, follow the instructions at https://git-scm.com/book/en/v2/Getting-Started-Installing-Git. 
 
-3. Clone the FHIR specification from GitHub by browsing to https://github.com/hl7/fhir (NOTE: this link will be broken until 9/7; for a preview, see https://github.com/hl7-fhir/fhir-svn). and choosing "Clone or download". You can clone using HTTPS, in which case you'll need to enter your username and password each time you connect; or you can set up ssh keys to automatically authenticate ([details here](https://help.github.com/articles/connecting-to-github-with-ssh/)).
+3. Clone the FHIR specification from GitHub by browsing to https://github.com/hl7/fhir, and choosing "Clone or download". You can clone using HTTPS, in which case you'll need to enter your username and password each time you connect; or you can set up ssh keys to automatically authenticate ([details here](https://help.github.com/articles/connecting-to-github-with-ssh/)).
 
 
 ## Submit changes to the FHIR spec by pushing from a local clone
@@ -20,17 +20,23 @@ Now that you have a local clone of the FHIR spec, you can get to work making the
 
 4. Now, review your changes. To see what files have changed, you can run `git status`; to see a diff you can run `git diff`. A full tutorial on git is beyond the scope of this guide, but https://git-scm.com/book/en/v2 provides an excellent starting point.
 
-5. Run the FHIR build tool to make sure you haven't inadvertently introduced any errors in the process of your edits. The full detail on getting set up are available at http://wiki.hl7.org/index.php?title=FHIR_Build_Process — but if you've previously been making commits to FHIR via subversion, you should be all set up and you can just run `./publish.bat` (in Windows) or `./publish.sh` (in Mac or linux).
+5. Run the FHIR build tool to make sure you haven't inadvertently introduced any errors in the process of your edits. The full detail on getting set up are available at http://wiki.hl7.org/index.php?title=FHIR_Build_Process — but if you've previously been making commits to FHIR via subversion, you should be all set up and you can just run `./publish.bat` (in Windows) or `./publish.sh` (in Mac or Linux).
 
 6. If everything looks good, you can commit your work. First, add any files that need to be committed via `git add`. (In this case of this example, I'd do `git add source/history.html`) Then you can `git commit` to commit your changes. You'll be prompted for a commit message, who should be a short, descriptive explanation of the changes you've made. You can also supply this message directly via the `-m` flag, so in this example I might do `git commit -m "Add GitHub links to history.html"`
 
-7. If everything looks good, you can push your changes up to GitHub via `git push -u origin feature_branch_name`. (In this example, that'd be `git push -u origin jmandel-history-with-git`).
+7. Make sure that the main branch has not been updated in the mean time, and repeat step 1.
 
-8. Create a "Pull Request" in GitHub to get your changes merged. To do this you can browse to https://github.com/hl7/fhir (NOTE: this link will be broken until 9/7; for a preview, see https://github.com/hl7-fhir/fhir-svn) where you should see your recent change flagged at the top of the screen with a "Create pull request" button. (If not, just click "New pull request" and choose your newly pushed branch as the "compare:" branch.
+8. Merge the main branch into your feature branch name `git checkout feature_branch_name` (In this example, that'd be `git checkout jmandel-history-with-git`), followed by `git merge master`. If you encounter conflicts, these must be resolved.
 
-9. Once you complete the request by clicking the green "Create pull request" button, you'll see that status checks are pending. These status checks ensure that your branch is up-to-date and that your proposed changes have not introduced any build errors. (Behind the scenes, the FHIR build tool's `publish.sh` is running on a cloud server, just as it did on your local machine in step 5 to check for errors.)
+9. Repeat step 5, running  the FHIR build tool, to make sure the merge from step 8 was successful.
 
-10. Once status checks have completed without errors, you will be able to merge your pull request into the `master` branch. Just after you merge, you can click "Delete" in GitHub to delete your now-merged branch.
+10. If everything looks good, you can push your changes up to GitHub via `git push -u origin feature_branch_name`. (In this example, that'd be `git push -u origin jmandel-history-with-git`).
+
+11. Create a "Pull Request" in GitHub to get your changes merged. To do this you can browse to https://github.com/hl7/fhir (NOTE: this link will be broken until 9/7; for a preview, see https://github.com/hl7-fhir/fhir-svn) where you should see your recent change flagged at the top of the screen with a "Create pull request" button. (If not, just click "New pull request" and choose your newly pushed branch as the "compare:" branch.
+
+12. Once you complete the request by clicking the green "Create pull request" button, you'll see that status checks are pending. These status checks ensure that your branch is up-to-date and that your proposed changes have not introduced any build errors. (Behind the scenes, the FHIR build tool's `publish.sh` is running on a cloud server, just as it did on your local machine in step 5 to check for errors.)
+
+13. Once status checks have completed without errors, you will be able to merge your pull request into the `master` branch. Just after you merge, you can click "Delete" in GitHub to delete your now-merged branch.
 
 ## Quick-fix typos by direct edits in GitHub's UI
 
