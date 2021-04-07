@@ -22,11 +22,11 @@ Now that you have a local clone of the FHIR spec, you can get to work making the
 
 5. Run the FHIR build tool to make sure you haven't inadvertently introduced any errors in the process of your edits. The full detail on getting set up are available at http://wiki.hl7.org/index.php?title=FHIR_Build_Process — but if you've previously been making commits to FHIR via subversion, you should be all set up and you can just run `./publish.bat` (in Windows) or `./publish.sh` (in Mac or Linux).
 
-6. If everything looks good, you can commit your work. First, add any files that need to be committed via `git add`. (In this case of this example, I'd do `git add source/history.html`) Then you can `git commit` to commit your changes. You'll be prompted for a commit message, who should be a short, descriptive explanation of the changes you've made. You can also supply this message directly via the `-m` flag, so in this example I might do `git commit -m "Add GitHub links to history.html"`
+6. If everything looks good, you can commit your work. First, add any files that need to be committed via `git add`. (In the case of this example, I'd do `git add source/history.html`. Pro tip: use `git status` to see what files have changed) Then you can `git commit` to commit your changes. You'll be prompted for a commit message, who should be a short, descriptive explanation of the changes you've made. You can also supply this message directly via the `-m` flag, so in this example I might do `git commit -m "Add GitHub links to history.html"`
 
 7. Make sure that the main branch has not been updated in the meantime, by repeating step 1.
 
-8. Merge the main branch into your feature branch name `git checkout feature_branch_name` (In this example, that'd be `git checkout jmandel-history-with-git`), followed by `git merge master`. If you encounter conflicts, these must be resolved.
+8. Merge the main branch into your feature branch name: `git checkout feature_branch_name` (in this example, that'd be `git checkout jmandel-history-with-git`), followed by `git merge master`. If you encounter conflicts, these must be resolved.
 
 9. Repeat step 5, running  the FHIR build tool, to make sure the merge from step 8 was successful.
 
