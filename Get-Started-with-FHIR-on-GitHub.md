@@ -42,7 +42,7 @@ Now that you have a local clone of the FHIR spec, you can get to work making the
 
 For a truly tiny specification change, like correcting a simple typo, it's possible to complete the editing and pull request process from directly within the web browser.
 
-1. Navigate to a page that has a typo, like https://github.com/hl7/fhir/blob/master/source/history.html. (NOTE: this link will be broken until 9/7; for a preview, see https://github.com/hl7-fhir/fhir-svn/blob/master/source/history.html) Then click the pencil icon ("edit this file") and make changes inline.
+1. Navigate to a page that has a typo, like https://github.com/hl7/fhir/blob/master/source/history.html. Then click the pencil icon ("edit this file") and make changes inline.
 
 2. At the bottom of the screen, add a description outlining your changes, and choose "Create a new branch", giving it a descriptive name.  A best practice is to prefix your branches with your github username. So for example if I wanted to propose an update to FHIR's `history.html` page to correct a spelling error, I might name the branch `jmandel-history-typo`.
 
