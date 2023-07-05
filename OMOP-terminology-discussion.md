@@ -99,8 +99,10 @@ To find the OMOP code for the SNOMED CT Code:
 ````
 http://{tx-server}/CodeSystem/$lookup?system=http://snomed.info/sct&code=62914000&property=omop&useSupplement=http://fhir.ohdsi.org/CodeSystem/snomed-mappings
 ````
-````json
+
 return:
+
+````json
 {
   "resourceType" : "Parameters",
   "parameter" : [{
@@ -345,7 +347,7 @@ and
     }]
   }]
 }
-```
+````
 
 To find the OMOP code for the SNOMED CT Code:
 ````
