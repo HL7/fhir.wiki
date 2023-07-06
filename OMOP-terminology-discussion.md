@@ -30,13 +30,14 @@ From TI minutes:
 
 ## Example Data
 
-* 381591 "Cerebrovascular disease", Domain = Condition, External Mapping = SNOMED:62914000
-* Alternative displays: 'CVD - Cerebrovascular disease', 'Cerebrovascular disease (disorder)'
-* Example Internal Relationship: 'Standard to Non-standard map (OMOP)' to 1568361 "Vascular syndromes of brain in cerebrovascular diseases", Domain = Condition, External Mapping = ICD10CM:G46
+|Type|Concept ID|Description|Domain|External Mapping Code System|External Mapping Concept ID|Alternative Display 1|Alternative Display 2|
+|----|----------|-----------|------|----------------------------|---------------------------|---------------------|---------------------|
+|Concept|381591|Cerebrovascular disease|Condition|SNOMED CT|62914000|CVD - Cerebrovascular disease|Cerebrovascular disease (disorder)|
+|Internal Relationship Standard to Non-standard map (OMOP)|1568361|Vascular syndromes of brain in cerebrovascular diseases|Condition|ICD10CM|G46|||
 
 This structure (which is a tiny subset of the relationships defined for 381591) says 
-that the concept id 381591 represents the SCT code 62914000, and there's also a 
-concept id 1568361 that maps to ICD10CM G46. 
+that the concept id 381591 represents the SNOMED CT code 62914000, and there's also a 
+concept id 1568361 that maps to ICD10CM code G46. 
 
 ## Versioning 
 
@@ -47,13 +48,13 @@ the most compelling is to use date of download from Athena (yyyy-mm-dd).
 
 ## OMOP Concepts Code System
 
-All the approaches below assume that there is a single FHIR code system for all 
+All the approaches below assume that there is a single FHIR CodeSystem for all 
 the OMOP concepts (all FHIR Concept IDs are unique within the whole space). In these
 examples, this code system is assigned the URL ```http://fhir.ohdsi.org/CodeSystem/concepts```.
 This would need to be formally agreed. The ConceptMap would include properties, designations, 
 and there would also be value sets and concepts. 
 
-The content of these resources is derived directly and algorothmically from the OMOP terminology content;
+The content of these resources is derived directly and algorithmically from the OMOP terminology content;
 all the is required for this is agree on the URLs and codes that represent the properties. 
 The appropriate properties depends on which of the approaches below is chosen.
 
@@ -61,9 +62,9 @@ The appropriate properties depends on which of the approaches below is chosen.
 
 The committee identified 3 approaches to consider:
 
-* Provide supplements to external coding systems that define the OMOP concept ID using properties
-* Provide OMOP Concepts as a Code System, with external mappings as a property
-* Provide OMOP Concepts as a Code System, with external mappings as a concept map
+* Provide supplements (as FHIR CodeSystem resources) to external coding systems that define the OMOP concept ID using properties
+* Provide OMOP Concepts as a FHIR CodeSystem, with external mappings as a property
+* Provide OMOP Concepts as a FHIR CodeSystem, with external mappings as a concept map
 
 ## Possible Approach one: Code System supplements 
 
@@ -432,5 +433,5 @@ in the OMOP tables, all we do is assign some fixed identifiers to them)
 ## indirect relationships 
 
 We haven't clarified in these approaches, or in the general case, whether the $translate operation does multi-hop translations. 
-e.g. if we're looking for OMOP concept Ids for SCT 62914000, we get back 381591, but do we also get 1568361? Do we assume that we could, or should? What about translating from SCT to ICD10 via these relationships in a single $translate?
+e.g. if we're looking for OMOP concept Ids for SNOMED CT 62914000, we get back 381591, but do we also get 1568361? Do we assume that we could, or should? What about translating from SNOMED CT to ICD10 via these relationships in a single $translate?
 
