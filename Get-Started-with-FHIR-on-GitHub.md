@@ -20,7 +20,7 @@ Now that you have a local clone of the FHIR spec, you can get to work making the
 
 4. Now, review your changes. To see what files have changed, you can run `git status`; to see a diff you can run `git diff`. A full tutorial on git is beyond the scope of this guide, but https://git-scm.com/book/en/v2 provides an excellent starting point.
 
-5. Run the FHIR build tool to make sure you haven't inadvertently introduced any errors in the process of your edits. The full detail on getting set up are available at https://confluence.hl7.org/display/FHIR/FHIR+Build+Proces — but if you've previously been making commits to FHIR via subversion, you should be all set up and you can just run `./publish.bat` (in Windows) or `./publish.sh` (in Mac or Linux).
+5. Run the FHIR build tool to make sure you haven't inadvertently introduced any errors in the process of your edits. The full detail on getting set up are available at https://confluence.hl7.org/display/FHIR/FHIR+Build+Process — but if you've previously been making commits to FHIR via subversion, you should be all set up and you can just run `./publish.bat` (in Windows) or `./publish.sh` (in Mac or Linux).
 
 6. If everything looks good, you can commit your work. First, add any files that need to be committed via `git add`. (In the case of this example, I'd do `git add source/history.html`. Pro tip: use `git status` to see what files have changed) Then you can `git commit` to commit your changes. You'll be prompted for a commit message, who should be a short, descriptive explanation of the changes you've made. You can also supply this message directly via the `-m` flag, so in this example I might do `git commit -m "Add GitHub links to history.html"`
 
